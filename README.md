@@ -6,6 +6,8 @@
 > **Snapshot Date:** 2011-12-10
 > **Environment:** Python 3.11 · pandas 2.2.3 · numpy 2.1.3 · scikit-learn · Windows
 
+![RFM segmentation](preview-rfm.png)
+
 ---
 
 ## Table of Contents
@@ -23,7 +25,13 @@
 
 ---
 
-## 1. Project Goal
+## 1. Project Goal### Figures from the run
+
+| Segment share | Top customers | Clusters in PCA space |
+| --- | --- | --- |
+| <img src="reports/figures/31_segment_share.png" width="300"> | <img src="reports/figures/08_top_customers.png" width="300"> | <img src="reports/figures/34_pca_clusters.png" width="300"> |
+
+
 
 **Segment customers into actionable marketing groups** based on their purchasing behaviour, so each group receives a different strategy: retention, re-engagement, onboarding, or suppression.
 
